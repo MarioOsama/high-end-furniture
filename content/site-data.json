@@ -1,7 +1,7 @@
 {
   "_source": {
     "sheet": "1qt4JrEKWfWwLBY4ehsH-bD8Txegt9jY4H8Tvn3PuV5Y",
-    "synced_at": "2026-12-02T12:29:50.643Z"
+    "synced_at": "2026-12-02T13:13:48.883Z"
   },
   "settings": {
     "whatsapp": {
@@ -29,7 +29,7 @@
       "en": ""
     },
     "map_url": {
-      "ar": "https://maps.app.goo.gl/FAaqKyGq25FTjNv58",
+      "ar": "",
       "en": ""
     },
     "facebook": {
@@ -37,7 +37,7 @@
       "en": ""
     },
     "form_endpoint": {
-      "ar": "",
+      "ar": "https://script.google.com/macros/s/AKfycbwMslQWJhtyW4OCFusFeTiNXoTbtvgWOWciKYBPWPYkM4ZjfAP9rUuX3SsWrnDmBA9r/exec",
       "en": ""
     },
     "story": {

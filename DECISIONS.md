@@ -31,6 +31,7 @@ Design source of truth: https://claude.ai/code/artifact/7a275590-83d2-4df6-a640-
 | Mobile, RTL | Scroll-reveal animations push elements off the edge, so the page can scroll sideways by ~40px | `html{overflow-x:clip}`: no sideways scrolling |
 | Trust strip, 640–899px | 4 items in a 3-column grid leave one empty cell | 2 × 2 at those widths |
 | Mobile artboards | Shown as static boards in the design tool | The site follows the design CSS's own breakpoints |
+| Home hero | Single static photo (terracotta living corner) with a navy gradient | Same (the earlier 4-photo carousel was removed on 2026-12-02 at the user's request). The photo is the design's own asset, not a factory photo; swap it via the `hero` slot in the sheet's media tab |
 
 ## Content sheet
 
@@ -38,3 +39,10 @@ Design source of truth: https://claude.ai/code/artifact/7a275590-83d2-4df6-a640-
 - Images folder: "High-End Furniture — صور الموقع" (id `1n41ZfvBO4XOKU4awUr9waCEfRHfJh16L`).
 - Sharing "Anyone with the link — Viewer" approved by the user on 2026-12-02; the Drive connector can't set it, so the user sets it in Drive.
 - Leads (customer data) go to a separate private sheet created by `apps-script/Code.gs` → `setup()`.
+
+## Lead intake (Apps Script)
+
+- Project "High-End Furniture Leads" in the owner's Google account, deployed 2026-12-02 as a Web app (Execute as: Me, Who has access: Anyone), deployment "Website lead intake v1".
+- Its `/exec` URL is in the content sheet → settings → `form_endpoint`, so both languages post to it.
+- `NOTIFY_EMAIL` is set only in the deployed copy; the repo copy keeps it empty on purpose (public repo).
+- After editing the script: Deploy → Manage deployments → Edit → Version: New version (keeps the same URL).
