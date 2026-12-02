@@ -1,7 +1,7 @@
 {
   "_source": {
     "sheet": "1qt4JrEKWfWwLBY4ehsH-bD8Txegt9jY4H8Tvn3PuV5Y",
-    "synced_at": "2026-12-02T12:04:07.919Z"
+    "synced_at": "2026-12-02T12:29:50.643Z"
   },
   "settings": {
     "whatsapp": {
@@ -29,7 +29,7 @@
       "en": ""
     },
     "map_url": {
-      "ar": "",
+      "ar": "https://maps.app.goo.gl/FAaqKyGq25FTjNv58",
       "en": ""
     },
     "facebook": {
@@ -66,33 +66,12 @@
     }
   },
   "media": {
-    "hero-1": {
-      "image": "reception-curved-sofas.jpg",
-      "alt_ar": "ريسبشن بكنب منحني وفوتيهات",
-      "alt_en": "Reception with curved sofas",
-      "caption_ar": "ريسبشن كامل · من شغلنا المنفذ",
-      "caption_en": "Full reception · delivered project"
-    },
-    "hero-2": {
-      "image": "wardrobe-white-glass.jpg",
-      "alt_ar": "دولاب أبيض بأبواب زجاج وإضاءة",
-      "alt_en": "White wardrobe with glass doors",
-      "caption_ar": "دواليب بأبواب زجاج وإضاءة",
-      "caption_en": "Glass-door wardrobes with lighting"
-    },
-    "hero-3": {
-      "image": "dining-glass-top.jpg",
-      "alt_ar": "سفرة زجاج وكراسي خشب",
-      "alt_en": "Glass dining table",
-      "caption_ar": "سفرة بسطح زجاج",
-      "caption_en": "Glass-top dining set"
-    },
-    "hero-4": {
-      "image": "bedroom-upholstered-bench.jpg",
-      "alt_ar": "غرفة نوم ببنش",
-      "alt_en": "Bedroom with bench",
-      "caption_ar": "غرفة نوم بظهر مُنجّد",
-      "caption_en": "Bedroom with upholstered headboard"
+    "hero": {
+      "image": "hero-living-terracotta.jpg",
+      "alt_ar": "ركن معيشة بكنبة تراكوتا وإضاءة دافية",
+      "alt_en": "Living corner with a terracotta sofa and warm lighting",
+      "caption_ar": "",
+      "caption_en": ""
     },
     "cat-bed": {
       "image": "bedroom-upholstered-bench.jpg",

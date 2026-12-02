@@ -2,7 +2,6 @@
 import Link from "next/link";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import HeroSlider from "@/components/HeroSlider";
 import MiniForm from "@/components/MiniForm";
 import { ArrowLink, SecHead } from "@/components/blocks";
 import { CubeIcon, ShieldIcon, TruckIcon, WhatsAppIcon, WrenchIcon } from "@/components/icons";
@@ -26,10 +25,7 @@ export default function HomePage({ locale }: { locale: Locale }) {
   const t = dict(locale);
   const h = t.home;
   const wa = waLink(t.wa.general);
-  const slides = [1, 2, 3, 4]
-    .map((i) => media(`hero-${i}`))
-    .filter((m) => !!m)
-    .map((m) => ({ src: mediaUrl(m.image), alt: pick(m, "alt", locale), tag: pick(m, "caption", locale) }));
+  const hero = media("hero");
   const reviews = testimonials();
 
   return (
@@ -61,7 +57,26 @@ export default function HomePage({ locale }: { locale: Locale }) {
               ))}
             </div>
           </div>
-          <HeroSlider slides={slides} dotLabel={slides.map((_, i) => h.slide(i + 1))} />
+          {/* One static photo, fading into the navy on the side of the copy (as in the design). */}
+          <div className="hero-media">
+            {hero && (
+              <img
+                src={mediaUrl(hero.image)}
+                alt={pick(hero, "alt", locale)}
+                fetchPriority="high"
+                style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover", objectPosition: "center 62%" }}
+              />
+            )}
+            <div
+              aria-hidden="true"
+              style={{
+                position: "absolute",
+                inset: 0,
+                background: `linear-gradient(to ${locale === "ar" ? "left" : "right"}, #16203A 0%, rgba(22,32,58,.82) 10%, rgba(22,32,58,.35) 28%, rgba(22,32,58,0) 50%)`,
+                pointerEvents: "none",
+              }}
+            />
+          </div>
         </section>
 
         {/* Trust strip */}

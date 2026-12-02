@@ -82,7 +82,6 @@ const ar = {
       { n: "7", label: "سنين ضمان على شغلنا" },
       { n: "6", label: "شهور بين كل صيانة مجانية" },
     ],
-    slide: (i: number) => `الصورة ${i}`,
     trustLabel: "ليه تختارنا",
     trust: [
       { b: "ضمان 7 سنين", s: "على التصنيع والخامات" },
@@ -379,7 +378,6 @@ const en: Dict = {
       { n: "7", label: "years of warranty" },
       { n: "6", label: "months between free maintenance visits" },
     ],
-    slide: (i: number) => `Slide ${i}`,
     trustLabel: "Why choose us",
     trust: [
       { b: "7-year warranty", s: "on manufacturing and materials" },
