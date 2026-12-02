@@ -1,0 +1,65 @@
+# Builds the static site and publishes it to GitHub Pages.
+# Runs on every push to main, from the "Run workflow" button, and once a day,
+# so edits made in the Google Sheet reach the site without touching the code.
+name: Deploy to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    - cron: "0 1 * * *" # daily, 03:00 Cairo time
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # Content sheet id: repository variable SHEET_ID (Settings → Secrets and variables → Actions → Variables).
+      SHEET_ID: ${{ vars.SHEET_ID }}
+      NEXT_PUBLIC_BASE_PATH: /${{ github.event.repository.name }}
+      NEXT_PUBLIC_SITE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+      NEXT_TELEMETRY_DISABLED: 1
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # Keep images already downloaded from Drive between runs.
+      - uses: actions/cache@v4
+        with:
+          path: public/media/drive
+          key: drive-media-${{ github.run_id }}
+          restore-keys: drive-media-
+
+      - run: npm ci
+
+      # "prebuild" pulls the Google Sheet first; if it can't, the committed snapshot is used.
+      - run: npm run build
+
+      - run: touch out/.nojekyll
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
