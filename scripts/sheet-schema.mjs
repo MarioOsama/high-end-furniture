@@ -16,7 +16,10 @@ export const TABS = {
   faq: ["q_ar", "a_ar", "q_en", "a_en"],
 };
 
-export const CATEGORIES = ["bed", "living", "dining"];
+/** Tab ids (gid) in the content sheet. Override with SHEET_GIDS="settings=0,media=123,…" if the sheet is rebuilt. */
+export const TAB_GIDS = { settings: 0, media: 1, products: 2, projects: 3, testimonials: 4, faq: 5 };
+
+export const CATEGORIES =["bed", "living", "dining"];
 export const PROJECT_TAGS = ["living", "bed", "dining", "wardrobe"];
 
 /** Short help shown in the sheet's "note" column for each setting. */

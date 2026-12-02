@@ -13,7 +13,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { createHash } from "node:crypto";
 import { join } from "node:path";
 import sharp from "sharp";
-import { CATEGORIES, PROJECT_TAGS, TABS, parseCsv, rowsToObjects, splitList } from "./sheet-schema.mjs";
+import { CATEGORIES, PROJECT_TAGS, TABS, TAB_GIDS, parseCsv, rowsToObjects, splitList } from "./sheet-schema.mjs";
 
 const OUT = "content/site-data.json";
 const MEDIA = "public/media";
@@ -26,15 +26,35 @@ const sheetId = process.env.SHEET_ID || "";
 const warnings = [];
 const warn = (m) => { warnings.push(m); console.warn("⚠ " + m); };
 
+const gids = { ...TAB_GIDS };
+for (const pair of (process.env.SHEET_GIDS || "").split(",").filter(Boolean)) {
+  const [k, v] = pair.split("=");
+  if (k && v) gids[k.trim()] = Number(v);
+}
+
 async function readTab(tab) {
   if (fromDir) return readFileSync(join(fromDir, `${tab}.csv`), "utf8");
-  const url = `https://docs.google.com/spreadsheets/d/${sheetId}/gviz/tq?tqx=out:csv&headers=1&sheet=${encodeURIComponent(tab)}`;
+  // The export endpoint returns every cell as displayed (no per-column type guessing, unlike gviz).
+  const url = `https://docs.google.com/spreadsheets/d/${sheetId}/export?format=csv&gid=${gids[tab]}`;
   const res = await fetch(url, { redirect: "follow" });
   const type = res.headers.get("content-type") || "";
   if (!res.ok || !type.includes("csv")) {
     throw new Error(`tab "${tab}": HTTP ${res.status} (${type || "no type"}). Is the sheet shared as "anyone with the link can view"?`);
   }
   return res.text();
+}
+
+/** Make sure each tab has the columns we expect (catches a wrong gid or a renamed header). */
+function checkHeaders(tab, rows) {
+  const have = new Set((rows[0] || []).map((h) => h.trim()));
+  const required = TABS[tab].filter((h) => h !== "note");
+  const missing = required.filter((h) => !have.has(h));
+  if (missing.length) throw new Error(`tab "${tab}" is missing column(s): ${missing.join(", ")}`);
+}
+
+function annotate(msg) {
+  // Shows up as a yellow warning on the GitHub Actions run, so a stale site is noticed.
+  if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Content sync::${msg}`);
 }
 
 /* ---------- images ---------- */
@@ -165,9 +185,14 @@ async function main() {
   let tabs;
   try {
     tabs = {};
-    for (const tab of Object.keys(TABS)) tabs[tab] = rowsToObjects(parseCsv(await readTab(tab)));
+    for (const tab of Object.keys(TABS)) {
+      const rows = parseCsv(await readTab(tab));
+      checkHeaders(tab, rows);
+      tabs[tab] = rowsToObjects(rows);
+    }
   } catch (e) {
     console.warn(`sync: could not read the sheet — keeping the committed content. ${e.message}`);
+    annotate(`Sheet not read, site built from the saved snapshot. ${e.message}`);
     if (process.env.SYNC_STRICT) process.exit(1);
     return;
   }
@@ -179,6 +204,7 @@ async function main() {
     ...data,
   };
   writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
+  if (warnings.length) annotate(`${warnings.length} row(s) skipped or images missing — see the build log.`);
   console.log(
     `sync: ${data.products.length} products, ${data.projects.length} projects, ` +
     `${data.testimonials.length} testimonials, ${data.faq.length} FAQ, ${Object.keys(data.media).length} media slots` +
@@ -188,6 +214,7 @@ async function main() {
 
 main().catch((e) => {
   console.error("sync failed:", e.message);
+  annotate(`Sync failed, site built from the saved snapshot. ${e.message}`);
   console.error("The committed content/site-data.json was left unchanged.");
   process.exit(process.env.SYNC_STRICT ? 1 : 0);
 });

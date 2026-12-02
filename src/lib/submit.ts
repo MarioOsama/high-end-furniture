@@ -74,7 +74,11 @@ export async function submitLead(lead: Lead, target: LeadTarget): Promise<Submit
   const { endpoint } = target;
   if (!endpoint) {
     const url = `https://wa.me/${target.whatsapp}?text=${encodeURIComponent(leadToText(lead))}`;
-    window.open(url, "_blank", "noopener");
+    // After an await (photo compression) popup blockers may refuse a new tab;
+    // then go to WhatsApp in this tab so the request is never silently lost.
+    const win = window.open(url, "_blank");
+    if (win) win.opener = null;
+    else window.location.href = url;
     return { ok: true, via: "whatsapp" };
   }
   try {
