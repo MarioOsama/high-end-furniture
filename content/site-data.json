@@ -1,84 +1,685 @@
 {
-  "_source": "seed (from the approved design). Overwritten by `npm run sync` when SHEET_ID is set.",
+  "_source": {
+    "sheet": "1qt4JrEKWfWwLBY4ehsH-bD8Txegt9jY4H8Tvn3PuV5Y",
+    "synced_at": "2026-12-02T12:04:07.919Z"
+  },
   "settings": {
-    "whatsapp": { "ar": "201105301582", "en": "" },
-    "whatsapp_display": { "ar": "0110 530 1582", "en": "+20 110 530 1582" },
-    "phone": { "ar": "201105301542", "en": "" },
-    "phone_display": { "ar": "0110 530 1542", "en": "+20 110 530 1542" },
-    "address": { "ar": "القاهرة، جسر السويس، النزهة 2", "en": "El Nozha 2, Gesr El Suez, Cairo" },
-    "hours": { "ar": "", "en": "" },
-    "map_url": { "ar": "", "en": "" },
-    "facebook": { "ar": "https://www.facebook.com/hieghtend/", "en": "" },
-    "form_endpoint": { "ar": "", "en": "" },
-    "story": { "ar": "", "en": "" },
-    "timeline_1_year": { "ar": "", "en": "" },
-    "timeline_1_text": { "ar": "", "en": "" },
-    "timeline_2_year": { "ar": "", "en": "" },
-    "timeline_2_text": { "ar": "", "en": "" },
-    "warranty_coverage": { "ar": "", "en": "" }
+    "whatsapp": {
+      "ar": "201105301582",
+      "en": ""
+    },
+    "whatsapp_display": {
+      "ar": "0110 530 1582",
+      "en": "+20 110 530 1582"
+    },
+    "phone": {
+      "ar": "201105301542",
+      "en": ""
+    },
+    "phone_display": {
+      "ar": "0110 530 1542",
+      "en": "+20 110 530 1542"
+    },
+    "address": {
+      "ar": "القاهرة، جسر السويس، النزهة 2",
+      "en": "El Nozha 2, Gesr El Suez, Cairo"
+    },
+    "hours": {
+      "ar": "",
+      "en": ""
+    },
+    "map_url": {
+      "ar": "",
+      "en": ""
+    },
+    "facebook": {
+      "ar": "https://www.facebook.com/hieghtend/",
+      "en": ""
+    },
+    "form_endpoint": {
+      "ar": "",
+      "en": ""
+    },
+    "story": {
+      "ar": "",
+      "en": ""
+    },
+    "timeline_1_year": {
+      "ar": "",
+      "en": ""
+    },
+    "timeline_1_text": {
+      "ar": "",
+      "en": ""
+    },
+    "timeline_2_year": {
+      "ar": "",
+      "en": ""
+    },
+    "timeline_2_text": {
+      "ar": "",
+      "en": ""
+    },
+    "warranty_coverage": {
+      "ar": "",
+      "en": ""
+    }
   },
   "media": {
-    "hero-1": { "image": "reception-curved-sofas.jpg", "alt_ar": "ريسبشن بكنب منحني وفوتيهات", "alt_en": "Reception with curved sofas", "caption_ar": "ريسبشن كامل · من شغلنا المنفذ", "caption_en": "Full reception · delivered project" },
-    "hero-2": { "image": "wardrobe-white-glass.jpg", "alt_ar": "دولاب أبيض بأبواب زجاج وإضاءة", "alt_en": "White wardrobe with glass doors", "caption_ar": "دواليب بأبواب زجاج وإضاءة", "caption_en": "Glass-door wardrobes with lighting" },
-    "hero-3": { "image": "dining-glass-top.jpg", "alt_ar": "سفرة زجاج وكراسي خشب", "alt_en": "Glass dining table", "caption_ar": "سفرة بسطح زجاج", "caption_en": "Glass-top dining set" },
-    "hero-4": { "image": "bedroom-upholstered-bench.jpg", "alt_ar": "غرفة نوم ببنش", "alt_en": "Bedroom with bench", "caption_ar": "غرفة نوم بظهر مُنجّد", "caption_en": "Bedroom with upholstered headboard" },
-    "cat-bed": { "image": "bedroom-upholstered-bench.jpg", "alt_ar": "غرفة نوم بسرير بظهر مُنجّد وبنش", "alt_en": "Bedroom with upholstered headboard and bench", "caption_ar": "", "caption_en": "" },
-    "cat-living": { "image": "corner-sofa-green-velvet.jpg", "alt_ar": "ركنة قطيفة أخضر مع بوف", "alt_en": "Green velvet corner sofa with ottoman", "caption_ar": "", "caption_en": "" },
-    "cat-dining": { "image": "dining-glass-top.jpg", "alt_ar": "سفرة بسطح زجاج وكراسي خشب وقماش أخضر", "alt_en": "Glass dining table with wooden chairs", "caption_ar": "", "caption_en": "" },
-    "tile-a": { "image": "reception-dining-apartment.jpg", "alt_ar": "ريسبشن وسفرة في شقة", "alt_en": "Reception and dining in an apartment", "caption_ar": "ريسبشن وسفرة · شقة", "caption_en": "Reception and dining" },
-    "tile-b": { "image": "wardrobe-white-glass.jpg", "alt_ar": "دولاب أبيض بأبواب زجاج", "alt_en": "White wardrobe with glass doors", "caption_ar": "دواليب بأبواب زجاج", "caption_en": "Glass-door wardrobes" },
-    "tile-c": { "image": "dresser-walnut.jpg", "alt_ar": "تسريحة خشب بلون الجوز", "alt_en": "Walnut-finish dresser", "caption_ar": "تسريحة وبوف", "caption_en": "Dresser and pouf" },
-    "tile-d": { "image": "sofa-curved-beige.jpg", "alt_ar": "كنبة منحنية بيج", "alt_en": "Curved beige sofa", "caption_ar": "كنبة منحنية", "caption_en": "Curved sofa" },
-    "tile-e": { "image": "bedroom-upholstered-bench.jpg", "alt_ar": "غرفة نوم ببنش", "alt_en": "Master bedroom", "caption_ar": "غرفة نوم رئيسية", "caption_en": "Master bedroom" },
-    "tile-f": { "image": "dining-oval.jpg", "alt_ar": "سفرة بيضاوي وكراسي منجدة", "alt_en": "Oval dining table", "caption_ar": "سفرة بيضاوي", "caption_en": "Oval dining set" },
-    "tile-g": { "image": "corner-sofa-bed-beige.jpg", "alt_ar": "ركنة بيج بسرير", "alt_en": "Beige sofa bed", "caption_ar": "ركنة بتتفتح سرير", "caption_en": "Corner sofa bed" },
-    "craft-a": { "image": "bed-slats-solid-wood.jpg", "alt_ar": "هيكل سرير بشرائح خشب طبيعي", "alt_en": "Bed frame with solid wood slats", "caption_ar": "", "caption_en": "" },
-    "craft-b": { "image": "dresser-curved-drawers.jpg", "alt_ar": "تسريحة بأدراج منحنية", "alt_en": "Dresser with curved drawers", "caption_ar": "", "caption_en": "" },
-    "b2b": { "image": "corner-wardrobe-lit.jpg", "alt_ar": "دواليب ركنة بأبواب زجاج وإضاءة", "alt_en": "Corner wardrobes with glass doors and lighting", "caption_ar": "", "caption_en": "" },
-    "about-hero": { "image": "reception-curved-sofas.jpg", "alt_ar": "ريسبشن منفذ بكنب منحني", "alt_en": "Delivered reception with curved sofas", "caption_ar": "", "caption_en": "" },
-    "about-factory": { "image": "", "alt_ar": "من جوّه المصنع", "alt_en": "Inside the factory", "caption_ar": "", "caption_en": "" },
-    "about-craftsmen": { "image": "", "alt_ar": "الصنايعية", "alt_en": "Our craftsmen", "caption_ar": "", "caption_en": "" },
-    "about-showroom": { "image": "", "alt_ar": "المعرض", "alt_en": "The showroom", "caption_ar": "", "caption_en": "" }
+    "hero-1": {
+      "image": "reception-curved-sofas.jpg",
+      "alt_ar": "ريسبشن بكنب منحني وفوتيهات",
+      "alt_en": "Reception with curved sofas",
+      "caption_ar": "ريسبشن كامل · من شغلنا المنفذ",
+      "caption_en": "Full reception · delivered project"
+    },
+    "hero-2": {
+      "image": "wardrobe-white-glass.jpg",
+      "alt_ar": "دولاب أبيض بأبواب زجاج وإضاءة",
+      "alt_en": "White wardrobe with glass doors",
+      "caption_ar": "دواليب بأبواب زجاج وإضاءة",
+      "caption_en": "Glass-door wardrobes with lighting"
+    },
+    "hero-3": {
+      "image": "dining-glass-top.jpg",
+      "alt_ar": "سفرة زجاج وكراسي خشب",
+      "alt_en": "Glass dining table",
+      "caption_ar": "سفرة بسطح زجاج",
+      "caption_en": "Glass-top dining set"
+    },
+    "hero-4": {
+      "image": "bedroom-upholstered-bench.jpg",
+      "alt_ar": "غرفة نوم ببنش",
+      "alt_en": "Bedroom with bench",
+      "caption_ar": "غرفة نوم بظهر مُنجّد",
+      "caption_en": "Bedroom with upholstered headboard"
+    },
+    "cat-bed": {
+      "image": "bedroom-upholstered-bench.jpg",
+      "alt_ar": "غرفة نوم بسرير بظهر مُنجّد وبنش",
+      "alt_en": "Bedroom with upholstered headboard and bench",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "cat-living": {
+      "image": "corner-sofa-green-velvet.jpg",
+      "alt_ar": "ركنة قطيفة أخضر مع بوف",
+      "alt_en": "Green velvet corner sofa with ottoman",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "cat-dining": {
+      "image": "dining-glass-top.jpg",
+      "alt_ar": "سفرة بسطح زجاج وكراسي خشب وقماش أخضر",
+      "alt_en": "Glass dining table with wooden chairs",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "tile-a": {
+      "image": "reception-dining-apartment.jpg",
+      "alt_ar": "ريسبشن وسفرة في شقة",
+      "alt_en": "Reception and dining in an apartment",
+      "caption_ar": "ريسبشن وسفرة · شقة",
+      "caption_en": "Reception and dining"
+    },
+    "tile-b": {
+      "image": "wardrobe-white-glass.jpg",
+      "alt_ar": "دولاب أبيض بأبواب زجاج",
+      "alt_en": "White wardrobe with glass doors",
+      "caption_ar": "دواليب بأبواب زجاج",
+      "caption_en": "Glass-door wardrobes"
+    },
+    "tile-c": {
+      "image": "dresser-walnut.jpg",
+      "alt_ar": "تسريحة خشب بلون الجوز",
+      "alt_en": "Walnut-finish dresser",
+      "caption_ar": "تسريحة وبوف",
+      "caption_en": "Dresser and pouf"
+    },
+    "tile-d": {
+      "image": "sofa-curved-beige.jpg",
+      "alt_ar": "كنبة منحنية بيج",
+      "alt_en": "Curved beige sofa",
+      "caption_ar": "كنبة منحنية",
+      "caption_en": "Curved sofa"
+    },
+    "tile-e": {
+      "image": "bedroom-upholstered-bench.jpg",
+      "alt_ar": "غرفة نوم ببنش",
+      "alt_en": "Master bedroom",
+      "caption_ar": "غرفة نوم رئيسية",
+      "caption_en": "Master bedroom"
+    },
+    "tile-f": {
+      "image": "dining-oval.jpg",
+      "alt_ar": "سفرة بيضاوي وكراسي منجدة",
+      "alt_en": "Oval dining table",
+      "caption_ar": "سفرة بيضاوي",
+      "caption_en": "Oval dining set"
+    },
+    "tile-g": {
+      "image": "corner-sofa-bed-beige.jpg",
+      "alt_ar": "ركنة بيج بسرير",
+      "alt_en": "Beige sofa bed",
+      "caption_ar": "ركنة بتتفتح سرير",
+      "caption_en": "Corner sofa bed"
+    },
+    "craft-a": {
+      "image": "bed-slats-solid-wood.jpg",
+      "alt_ar": "هيكل سرير بشرائح خشب طبيعي",
+      "alt_en": "Bed frame with solid wood slats",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "craft-b": {
+      "image": "dresser-curved-drawers.jpg",
+      "alt_ar": "تسريحة بأدراج منحنية",
+      "alt_en": "Dresser with curved drawers",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "b2b": {
+      "image": "corner-wardrobe-lit.jpg",
+      "alt_ar": "دواليب ركنة بأبواب زجاج وإضاءة",
+      "alt_en": "Corner wardrobes with glass doors and lighting",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "about-hero": {
+      "image": "reception-curved-sofas.jpg",
+      "alt_ar": "ريسبشن منفذ بكنب منحني",
+      "alt_en": "Delivered reception with curved sofas",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "about-factory": {
+      "image": "",
+      "alt_ar": "من جوّه المصنع",
+      "alt_en": "Inside the factory",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "about-craftsmen": {
+      "image": "",
+      "alt_ar": "الصنايعية",
+      "alt_en": "Our craftsmen",
+      "caption_ar": "",
+      "caption_en": ""
+    },
+    "about-showroom": {
+      "image": "",
+      "alt_ar": "المعرض",
+      "alt_en": "The showroom",
+      "caption_ar": "",
+      "caption_en": ""
+    }
   },
   "products": [
-    { "slug": "bedroom-upholstered-bench", "category": "bed", "name_ar": "غرفة نوم بظهر مُنجّد وبنش", "name_en": "Bedroom with upholstered headboard and bench", "type_ar": "سرير", "type_en": "Bed", "images": ["bedroom-upholstered-bench.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "corner-sofa-green-velvet", "category": "living", "name_ar": "ركنة قطيفة أخضر مع بوف", "name_en": "Green velvet corner sofa with ottoman", "type_ar": "ركنة", "type_en": "Corner sofa", "images": ["corner-sofa-green-velvet.jpg", "sofa-set-green-ribbed-table.jpg"], "code": "", "description_ar": "ركنة بمساند عريضة ومخدات ظهر منفوشة، مع بوف منفصل بيتحرك حسب احتياجك. من مشروع منفذ، ونقدر نفصّلها على مقاس مساحتك.", "description_en": "A corner sofa with wide arms and plump back cushions, plus a separate ottoman you can move where you need it. From a delivered project, and we can make it to fit your space.", "frame_ar": "", "frame_en": "" },
-    { "slug": "dining-glass-top", "category": "dining", "name_ar": "سفرة بسطح زجاج وكراسي منجدة", "name_en": "Glass-top dining table with upholstered chairs", "type_ar": "سفرة", "type_en": "Dining set", "images": ["dining-glass-top.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "wardrobe-white-glass", "category": "bed", "name_ar": "دولاب أبيض بأبواب زجاج", "name_en": "White wardrobe with glass doors", "type_ar": "دولاب", "type_en": "Wardrobe", "images": ["wardrobe-white-glass.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "sofa-curved-beige", "category": "living", "name_ar": "كنبة منحنية بيج", "name_en": "Curved beige sofa", "type_ar": "كنبة", "type_en": "Sofa", "images": ["sofa-curved-beige.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dining-oval", "category": "dining", "name_ar": "سفرة بيضاوي خشب", "name_en": "Oval wooden dining table", "type_ar": "سفرة", "type_en": "Dining set", "images": ["dining-oval.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dresser-walnut", "category": "bed", "name_ar": "تسريحة خشب بلون الجوز", "name_en": "Walnut-finish dresser", "type_ar": "تسريحة", "type_en": "Dresser", "images": ["dresser-walnut.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "corner-sofa-grey", "category": "living", "name_ar": "ركنة رمادي بمساند", "name_en": "Grey corner sofa with wide arms", "type_ar": "ركنة", "type_en": "Corner sofa", "images": ["corner-sofa-grey.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "tv-unit-floating", "category": "dining", "name_ar": "وحدة TV معلّقة", "name_en": "Floating TV unit", "type_ar": "وحدة TV", "type_en": "TV unit", "images": ["tv-unit-floating.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "bed-hydraulic-storage", "category": "bed", "name_ar": "سرير بتخزين هيدروليك", "name_en": "Bed with hydraulic storage", "type_ar": "سرير", "type_en": "Bed", "images": ["bed-hydraulic-storage.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "corner-sofa-bed-beige", "category": "living", "name_ar": "ركنة بيج بتتفتح سرير", "name_en": "Beige corner sofa bed", "type_ar": "ركنة", "type_en": "Corner sofa", "images": ["corner-sofa-bed-beige.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dining-curved-chairs", "category": "dining", "name_ar": "سفرة خشب بكراسي منحنية", "name_en": "Wooden dining set with curved chairs", "type_ar": "سفرة", "type_en": "Dining set", "images": ["dining-curved-chairs.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "corner-wardrobe-lit", "category": "bed", "name_ar": "دولاب ركنة بإضاءة", "name_en": "Corner wardrobe with lighting", "type_ar": "دولاب", "type_en": "Wardrobe", "images": ["corner-wardrobe-lit.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "sofa-set-green-ribbed-table", "category": "living", "name_ar": "طقم كنب أخضر وترابيزة مضلعة", "name_en": "Green sofa set with ribbed coffee table", "type_ar": "كنبة", "type_en": "Sofa", "images": ["sofa-set-green-ribbed-table.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dining-reception-matching", "category": "dining", "name_ar": "سفرة وريسبشن متناسقين", "name_en": "Matching dining and reception", "type_ar": "سفرة", "type_en": "Dining set", "images": ["dining-reception-matching.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dresser-curved-drawers", "category": "bed", "name_ar": "تسريحة بأدراج منحنية", "name_en": "Dresser with curved drawers", "type_ar": "تسريحة", "type_en": "Dresser", "images": ["dresser-curved-drawers.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "reception-curved-sofas", "category": "living", "name_ar": "ريسبشن بكنب منحني", "name_en": "Reception with curved sofas", "type_ar": "أنتريه", "type_en": "Living set", "images": ["reception-curved-sofas.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "bed-grey-velvet", "category": "bed", "name_ar": "سرير بظهر قطيفة رمادي", "name_en": "Bed with grey velvet headboard", "type_ar": "سرير", "type_en": "Bed", "images": ["bed-grey-velvet.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dresser-tall-mirror", "category": "bed", "name_ar": "تسريحة بمراية طولية", "name_en": "Dresser with full-length mirror", "type_ar": "تسريحة", "type_en": "Dresser", "images": ["dresser-tall-mirror.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "wardrobe-frosted-glass", "category": "bed", "name_ar": "دولاب بباب زجاج فاميه", "name_en": "Wardrobe with frosted glass door", "type_ar": "دولاب", "type_en": "Wardrobe", "images": ["wardrobe-frosted-glass.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "dresser-white-oval-mirror", "category": "bed", "name_ar": "تسريحة بيضا بمراية بيضاوي", "name_en": "White dresser with oval mirror", "type_ar": "تسريحة", "type_en": "Dresser", "images": ["dresser-white-oval-mirror.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" },
-    { "slug": "bed-curved-headboard", "category": "bed", "name_ar": "سرير بظهر منحني", "name_en": "Bed with curved headboard", "type_ar": "سرير", "type_en": "Bed", "images": ["bed-curved-headboard.jpg"], "code": "", "description_ar": "", "description_en": "", "frame_ar": "", "frame_en": "" }
+    {
+      "slug": "bedroom-upholstered-bench",
+      "category": "bed",
+      "name_ar": "غرفة نوم بظهر مُنجّد وبنش",
+      "name_en": "Bedroom with upholstered headboard and bench",
+      "type_ar": "سرير",
+      "type_en": "Bed",
+      "images": [
+        "bedroom-upholstered-bench.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "corner-sofa-green-velvet",
+      "category": "living",
+      "name_ar": "ركنة قطيفة أخضر مع بوف",
+      "name_en": "Green velvet corner sofa with ottoman",
+      "type_ar": "ركنة",
+      "type_en": "Corner sofa",
+      "images": [
+        "corner-sofa-green-velvet.jpg",
+        "sofa-set-green-ribbed-table.jpg"
+      ],
+      "code": "",
+      "description_ar": "ركنة بمساند عريضة ومخدات ظهر منفوشة، مع بوف منفصل بيتحرك حسب احتياجك. من مشروع منفذ، ونقدر نفصّلها على مقاس مساحتك.",
+      "description_en": "A corner sofa with wide arms and plump back cushions, plus a separate ottoman you can move where you need it. From a delivered project, and we can make it to fit your space.",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dining-glass-top",
+      "category": "dining",
+      "name_ar": "سفرة بسطح زجاج وكراسي منجدة",
+      "name_en": "Glass-top dining table with upholstered chairs",
+      "type_ar": "سفرة",
+      "type_en": "Dining set",
+      "images": [
+        "dining-glass-top.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "wardrobe-white-glass",
+      "category": "bed",
+      "name_ar": "دولاب أبيض بأبواب زجاج",
+      "name_en": "White wardrobe with glass doors",
+      "type_ar": "دولاب",
+      "type_en": "Wardrobe",
+      "images": [
+        "wardrobe-white-glass.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "sofa-curved-beige",
+      "category": "living",
+      "name_ar": "كنبة منحنية بيج",
+      "name_en": "Curved beige sofa",
+      "type_ar": "كنبة",
+      "type_en": "Sofa",
+      "images": [
+        "sofa-curved-beige.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dining-oval",
+      "category": "dining",
+      "name_ar": "سفرة بيضاوي خشب",
+      "name_en": "Oval wooden dining table",
+      "type_ar": "سفرة",
+      "type_en": "Dining set",
+      "images": [
+        "dining-oval.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dresser-walnut",
+      "category": "bed",
+      "name_ar": "تسريحة خشب بلون الجوز",
+      "name_en": "Walnut-finish dresser",
+      "type_ar": "تسريحة",
+      "type_en": "Dresser",
+      "images": [
+        "dresser-walnut.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "corner-sofa-grey",
+      "category": "living",
+      "name_ar": "ركنة رمادي بمساند",
+      "name_en": "Grey corner sofa with wide arms",
+      "type_ar": "ركنة",
+      "type_en": "Corner sofa",
+      "images": [
+        "corner-sofa-grey.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "tv-unit-floating",
+      "category": "dining",
+      "name_ar": "وحدة TV معلّقة",
+      "name_en": "Floating TV unit",
+      "type_ar": "وحدة TV",
+      "type_en": "TV unit",
+      "images": [
+        "tv-unit-floating.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "bed-hydraulic-storage",
+      "category": "bed",
+      "name_ar": "سرير بتخزين هيدروليك",
+      "name_en": "Bed with hydraulic storage",
+      "type_ar": "سرير",
+      "type_en": "Bed",
+      "images": [
+        "bed-hydraulic-storage.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "corner-sofa-bed-beige",
+      "category": "living",
+      "name_ar": "ركنة بيج بتتفتح سرير",
+      "name_en": "Beige corner sofa bed",
+      "type_ar": "ركنة",
+      "type_en": "Corner sofa",
+      "images": [
+        "corner-sofa-bed-beige.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dining-curved-chairs",
+      "category": "dining",
+      "name_ar": "سفرة خشب بكراسي منحنية",
+      "name_en": "Wooden dining set with curved chairs",
+      "type_ar": "سفرة",
+      "type_en": "Dining set",
+      "images": [
+        "dining-curved-chairs.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "corner-wardrobe-lit",
+      "category": "bed",
+      "name_ar": "دولاب ركنة بإضاءة",
+      "name_en": "Corner wardrobe with lighting",
+      "type_ar": "دولاب",
+      "type_en": "Wardrobe",
+      "images": [
+        "corner-wardrobe-lit.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "sofa-set-green-ribbed-table",
+      "category": "living",
+      "name_ar": "طقم كنب أخضر وترابيزة مضلعة",
+      "name_en": "Green sofa set with ribbed coffee table",
+      "type_ar": "كنبة",
+      "type_en": "Sofa",
+      "images": [
+        "sofa-set-green-ribbed-table.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dining-reception-matching",
+      "category": "dining",
+      "name_ar": "سفرة وريسبشن متناسقين",
+      "name_en": "Matching dining and reception",
+      "type_ar": "سفرة",
+      "type_en": "Dining set",
+      "images": [
+        "dining-reception-matching.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dresser-curved-drawers",
+      "category": "bed",
+      "name_ar": "تسريحة بأدراج منحنية",
+      "name_en": "Dresser with curved drawers",
+      "type_ar": "تسريحة",
+      "type_en": "Dresser",
+      "images": [
+        "dresser-curved-drawers.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "reception-curved-sofas",
+      "category": "living",
+      "name_ar": "ريسبشن بكنب منحني",
+      "name_en": "Reception with curved sofas",
+      "type_ar": "أنتريه",
+      "type_en": "Living set",
+      "images": [
+        "reception-curved-sofas.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "bed-grey-velvet",
+      "category": "bed",
+      "name_ar": "سرير بظهر قطيفة رمادي",
+      "name_en": "Bed with grey velvet headboard",
+      "type_ar": "سرير",
+      "type_en": "Bed",
+      "images": [
+        "bed-grey-velvet.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dresser-tall-mirror",
+      "category": "bed",
+      "name_ar": "تسريحة بمراية طولية",
+      "name_en": "Dresser with full-length mirror",
+      "type_ar": "تسريحة",
+      "type_en": "Dresser",
+      "images": [
+        "dresser-tall-mirror.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "wardrobe-frosted-glass",
+      "category": "bed",
+      "name_ar": "دولاب بباب زجاج فاميه",
+      "name_en": "Wardrobe with frosted glass door",
+      "type_ar": "دولاب",
+      "type_en": "Wardrobe",
+      "images": [
+        "wardrobe-frosted-glass.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "dresser-white-oval-mirror",
+      "category": "bed",
+      "name_ar": "تسريحة بيضا بمراية بيضاوي",
+      "name_en": "White dresser with oval mirror",
+      "type_ar": "تسريحة",
+      "type_en": "Dresser",
+      "images": [
+        "dresser-white-oval-mirror.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    },
+    {
+      "slug": "bed-curved-headboard",
+      "category": "bed",
+      "name_ar": "سرير بظهر منحني",
+      "name_en": "Bed with curved headboard",
+      "type_ar": "سرير",
+      "type_en": "Bed",
+      "images": [
+        "bed-curved-headboard.jpg"
+      ],
+      "code": "",
+      "description_ar": "",
+      "description_en": "",
+      "frame_ar": "",
+      "frame_en": ""
+    }
   ],
   "projects": [
-    { "title_ar": "ريسبشن وسفرة في شقة", "title_en": "Reception and dining in an apartment", "tag": "living", "location_ar": "", "location_en": "", "images": ["reception-dining-apartment.jpg", "reception-curved-sofas.jpg", "dining-reception-matching.jpg"] },
-    { "title_ar": "غرفة نوم رئيسية", "title_en": "Master bedroom", "tag": "bed", "location_ar": "", "location_en": "", "images": ["bedroom-upholstered-bench.jpg", "bed-grey-velvet.jpg", "bed-hydraulic-storage.jpg"] },
-    { "title_ar": "دواليب بأبواب زجاج وإضاءة", "title_en": "Glass-door wardrobes with lighting", "tag": "wardrobe", "location_ar": "", "location_en": "", "images": ["corner-wardrobe-lit.jpg", "wardrobe-white-glass.jpg", "wardrobe-frosted-glass.jpg"] },
-    { "title_ar": "سفرة بيضاوي وكراسي منجدة", "title_en": "Oval dining table with upholstered chairs", "tag": "dining", "location_ar": "", "location_en": "", "images": ["dining-oval.jpg", "dining-curved-chairs.jpg", "dining-glass-top.jpg"] },
-    { "title_ar": "ركنات وكنب قطيفة", "title_en": "Velvet corner sofas and sofas", "tag": "living", "location_ar": "", "location_en": "", "images": ["corner-sofa-green-velvet.jpg", "sofa-set-green-ribbed-table.jpg", "corner-sofa-grey.jpg"] },
-    { "title_ar": "تسريحات بتصميمات مختلفة", "title_en": "Dressers in different designs", "tag": "bed", "location_ar": "", "location_en": "", "images": ["dresser-curved-drawers.jpg", "dresser-tall-mirror.jpg", "dresser-white-oval-mirror.jpg"] }
+    {
+      "title_ar": "ريسبشن وسفرة في شقة",
+      "title_en": "Reception and dining in an apartment",
+      "tag": "living",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "reception-dining-apartment.jpg",
+        "reception-curved-sofas.jpg",
+        "dining-reception-matching.jpg"
+      ]
+    },
+    {
+      "title_ar": "غرفة نوم رئيسية",
+      "title_en": "Master bedroom",
+      "tag": "bed",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "bedroom-upholstered-bench.jpg",
+        "bed-grey-velvet.jpg",
+        "bed-hydraulic-storage.jpg"
+      ]
+    },
+    {
+      "title_ar": "دواليب بأبواب زجاج وإضاءة",
+      "title_en": "Glass-door wardrobes with lighting",
+      "tag": "wardrobe",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "corner-wardrobe-lit.jpg",
+        "wardrobe-white-glass.jpg",
+        "wardrobe-frosted-glass.jpg"
+      ]
+    },
+    {
+      "title_ar": "سفرة بيضاوي وكراسي منجدة",
+      "title_en": "Oval dining table with upholstered chairs",
+      "tag": "dining",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "dining-oval.jpg",
+        "dining-curved-chairs.jpg",
+        "dining-glass-top.jpg"
+      ]
+    },
+    {
+      "title_ar": "ركنات وكنب قطيفة",
+      "title_en": "Velvet corner sofas and sofas",
+      "tag": "living",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "corner-sofa-green-velvet.jpg",
+        "sofa-set-green-ribbed-table.jpg",
+        "corner-sofa-grey.jpg"
+      ]
+    },
+    {
+      "title_ar": "تسريحات بتصميمات مختلفة",
+      "title_en": "Dressers in different designs",
+      "tag": "bed",
+      "location_ar": "",
+      "location_en": "",
+      "images": [
+        "dresser-curved-drawers.jpg",
+        "dresser-tall-mirror.jpg",
+        "dresser-white-oval-mirror.jpg"
+      ]
+    }
   ],
   "testimonials": [],
   "faq": [
-    { "q_ar": "الضمان مدته قد إيه؟", "a_ar": "ضمان 7 سنين على القطع اللي بنصنّعها في مصنعنا.", "q_en": "How long is the warranty?", "a_en": "A 7-year warranty on the pieces we make in our factory." },
-    { "q_ar": "الضمان بيغطي إيه بالظبط؟", "a_ar": "", "q_en": "What exactly does the warranty cover?", "a_en": "" },
-    { "q_ar": "الصيانة المجانية بتتم إزاي؟", "a_ar": "كل 6 شهور بنتواصل معاك ونحدد ميعاد صيانة مجانية للأثاث.", "q_en": "How does the free maintenance work?", "a_en": "Every 6 months we contact you and book a free maintenance visit for your furniture." },
-    { "q_ar": "هشوف التصميم قبل التنفيذ؟", "a_ar": "أيوه. بعد المعاينة بنعملك تصميم 3D تشوف فيه الأثاث في مساحتك قبل ما نبدأ التصنيع.", "q_en": "Will I see the design before you build?", "a_en": "Yes. After the site visit we make a 3D design so you can see the furniture in your space before we start manufacturing." },
-    { "q_ar": "بتوصلوا وتركّبوا في محافظتي؟", "a_ar": "أيوه، بنوصّل ونركّب في كل محافظات مصر.", "q_en": "Do you deliver and install in my governorate?", "a_en": "Yes, we deliver and install in every governorate in Egypt." },
-    { "q_ar": "التسليم بياخد قد إيه؟", "a_ar": "بيتحدد حسب الأوردر وحجمه، وبنتفق على الميعاد مع عرض السعر.", "q_en": "How long does delivery take?", "a_en": "It depends on the order and its size; we agree on the date together with the quote." }
+    {
+      "q_ar": "الضمان مدته قد إيه؟",
+      "a_ar": "ضمان 7 سنين على القطع اللي بنصنّعها في مصنعنا.",
+      "q_en": "How long is the warranty?",
+      "a_en": "A 7-year warranty on the pieces we make in our factory."
+    },
+    {
+      "q_ar": "الضمان بيغطي إيه بالظبط؟",
+      "a_ar": "",
+      "q_en": "What exactly does the warranty cover?",
+      "a_en": ""
+    },
+    {
+      "q_ar": "الصيانة المجانية بتتم إزاي؟",
+      "a_ar": "كل 6 شهور بنتواصل معاك ونحدد ميعاد صيانة مجانية للأثاث.",
+      "q_en": "How does the free maintenance work?",
+      "a_en": "Every 6 months we contact you and book a free maintenance visit for your furniture."
+    },
+    {
+      "q_ar": "هشوف التصميم قبل التنفيذ؟",
+      "a_ar": "أيوه. بعد المعاينة بنعملك تصميم 3D تشوف فيه الأثاث في مساحتك قبل ما نبدأ التصنيع.",
+      "q_en": "Will I see the design before you build?",
+      "a_en": "Yes. After the site visit we make a 3D design so you can see the furniture in your space before we start manufacturing."
+    },
+    {
+      "q_ar": "بتوصلوا وتركّبوا في محافظتي؟",
+      "a_ar": "أيوه، بنوصّل ونركّب في كل محافظات مصر.",
+      "q_en": "Do you deliver and install in my governorate?",
+      "a_en": "Yes, we deliver and install in every governorate in Egypt."
+    },
+    {
+      "q_ar": "التسليم بياخد قد إيه؟",
+      "a_ar": "بيتحدد حسب الأوردر وحجمه، وبنتفق على الميعاد مع عرض السعر.",
+      "q_en": "How long does delivery take?",
+      "a_en": "It depends on the order and its size; we agree on the date together with the quote."
+    }
   ]
 }

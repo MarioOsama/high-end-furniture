@@ -198,9 +198,8 @@ async function main() {
   }
 
   const data = await build(tabs);
-  const previous = existsSync(OUT) ? JSON.parse(readFileSync(OUT, "utf8")) : {};
   const out = {
-    _source: { ...(previous._source || {}), sheet: fromDir ? `dir:${fromDir}` : sheetId, synced_at: new Date().toISOString() },
+    _source: { sheet: fromDir ? `dir:${fromDir}` : sheetId, synced_at: new Date().toISOString() },
     ...data,
   };
   writeFileSync(OUT, JSON.stringify(out, null, 2) + "\n");
