@@ -31,6 +31,16 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # "Re-run" on an old run would publish that old commit's code over the current site.
+      # Only the latest commit on main may be deployed; use "Run workflow" to refresh content.
+      - name: Refuse to deploy an old commit
+        run: |
+          latest=$(git ls-remote origin refs/heads/main | cut -f1)
+          if [ "$latest" != "$GITHUB_SHA" ]; then
+            echo "::error title=Old commit::This run is for ${GITHUB_SHA:0:7}, but main is now ${latest:0:7}. Re-running it would put an older version of the site online. Use Actions → Deploy to GitHub Pages → Run workflow instead."
+            exit 1
+          fi
+
       - uses: actions/setup-node@v4
         with:
           node-version: 22

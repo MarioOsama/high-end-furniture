@@ -64,6 +64,9 @@ with the request pre-filled.
 `.github/workflows/deploy.yml` builds and publishes on every push to `main`, from **Actions → Run workflow**,
 and daily at 03:00 Cairo time (so sheet edits go live on their own).
 
+To publish sheet edits right away, use **Actions → Deploy to GitHub Pages → Run workflow**. Don't use "Re-run" on an
+older run: it would rebuild that run's older code. The workflow now refuses to deploy anything but the latest commit on `main`.
+
 One-time settings in the GitHub repo:
 - **Settings → Pages → Source: GitHub Actions**
 - **Settings → Secrets and variables → Actions → Variables → `SHEET_ID`** = the content sheet id
